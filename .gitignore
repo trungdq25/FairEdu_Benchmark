@@ -1,0 +1,39 @@
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secret*.json
+*.pem
+*.key
+
+# IDE and temporary files
+.vscode/
+.idea/
+*.log
+*.backup
+*.bak
+
+# Raw and non-reviewed data
+data/
+public_reference_cache/
+
+# Generated outputs
+outputs_2_llm_paid/
+outputs_internal_seed_smoke_v52/
+outputs_REPORT_FINAL/
+*.zip
+
+# Trained model artifacts
+*.pkl
+*.joblib
+*.pt
+*.pth

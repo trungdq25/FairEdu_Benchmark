@@ -1,0 +1,6 @@
+# Tested by author at dependency level only; real SDV execution must be confirmed locally.
+pandas>=2.2,<3
+numpy>=1.26,<3
+scipy>=1.11,<2
+scikit-learn>=1.5,<2
+sdv==1.39.0

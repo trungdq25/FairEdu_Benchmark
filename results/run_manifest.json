@@ -1,0 +1,70 @@
+{
+  "version": "5.2.0",
+  "stage": "llm",
+  "methods": [
+    "LLM_EXT",
+    "LLM_EXT_FAIR"
+  ],
+  "datasets": [
+    "student_performance",
+    "student_oulad",
+    "student_dropout"
+  ],
+  "seeds": [
+    42,
+    2024,
+    7
+  ],
+  "created_utc": "2026-11-19T03:57:11.056360+00:00",
+  "versions": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "sdv": "1.39.0",
+    "torch": "2.15.0",
+    "tabfairgan": "0.1.0",
+    "openai": "3.55.0"
+  },
+  "code_sha256": "c29d9282118b6dedfd5640b4f1952a554c093e29aebffea78c66c210db8f5ec2",
+  "args": {
+    "stage": "llm",
+    "data_dir": "data",
+    "output_dir": "D:\\NCS\\FairEdu_Benchmark_2Runs_Integrated_v5_2\\outputs_2_llm_paid",
+    "datasets": "student_performance,student_oulad,student_dropout",
+    "methods": "LLM_EXT,LLM_EXT_FAIR",
+    "seeds": "42,2024,7",
+    "synthetic_rows": 0,
+    "rows_per_dataset": "student_performance=887,student_dropout=3760,student_oulad=6000",
+    "min_group_size": 10,
+    "min_group_positive": 5,
+    "min_group_negative": 5,
+    "bootstrap_reps": 200,
+    "macro_policy": "joint",
+    "reuse_raw_from": "",
+    "gan_epochs": 100,
+    "max_gan_train_rows": 0,
+    "tabfairgan_epochs": 100,
+    "tabfairgan_batch_size": 256,
+    "device": "auto",
+    "stop_on_error": true,
+    "check_api": false,
+    "confirm_paid_api": true,
+    "llm_base_url": "https://api.openai.com/v1",
+    "llm_model": "gpt-4o-mini",
+    "llm_api_key_env": "OPENAI_API_KEY",
+    "llm_batch_size": 10,
+    "llm_parallel": 2,
+    "llm_batch_size_map": "student_performance=12,student_dropout=8,student_oulad=40",
+    "llm_retries": 3,
+    "llm_context_examples": 1,
+    "llm_max_categories": 25,
+    "llm_temperature": 0.2,
+    "llm_max_output_tokens": 8000,
+    "llm_timeout": 300.0,
+    "llm_input_price_per_million": 0.0,
+    "llm_output_price_per_million": 0.0
+  }
+}
